@@ -639,7 +639,6 @@
 
     document.addEventListener("DOMContentLoaded", function () {
       var stickyElement = document.querySelector('.sticky_row');
-
       window.addEventListener('scroll', function () {
         var rect = stickyElement.getBoundingClientRect();
         if (rect.top <= 0) {
@@ -648,6 +647,24 @@
           stickyElement.classList.remove('bgcolor');
         }
       });
+
+      const resumeLink = document.getElementById("downloadBtn");
+      if (resumeLink) {
+        resumeLink.addEventListener("click", function () {
+            // Push event to Google Tag Manager
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({
+                event: "resume_click",
+                event_category: "engagement",
+                event_label: "View Resume"
+            });
+            // Send event directly to Google Analytics 4
+            gtag("event", "resume_click", {
+                event_category: "engagement",
+                event_label: "View Resume"
+            });
+        });
+      }
     });
 
     $('#downloadBtn1').click(function () {
