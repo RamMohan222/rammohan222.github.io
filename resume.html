@@ -392,6 +392,26 @@
   </a>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.2/html2pdf.bundle.min.js"></script>
   <script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const resumeLink = document.getElementById("downloadBtn");
+        if (resumeLink) {
+            resumeLink.addEventListener("click", function () {
+                // Push event to Google Tag Manager
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({
+                    event: "resume_download",
+                    event_category: "engagement",
+                    event_label: "Resume Download"
+                });
+    
+                // Send event directly to Google Analytics 4
+                gtag("event", "resume_download", {
+                    event_category: "engagement",
+                    event_label: "Resume Download"
+                });
+            });
+        }
+    });
     /* https://ekoopmans.github.io/html2pdf.js/ */
     document.getElementById('downloadBtn_stop').addEventListener('click', function () {
       const element = document.body;
