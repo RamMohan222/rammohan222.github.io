@@ -252,6 +252,28 @@
       content: "- ";
     }
 
+    /* trying to inherit default html button style */
+    .downloadBtn {
+      appearance: auto;
+      display: inline-block;
+      text-align: center;
+      cursor: default;
+  
+      box-sizing: border-box;
+  
+      padding: 2px 6px;
+  
+      border: 2px outset ButtonBorder;
+      border-radius: 0;
+  
+      background-color: ButtonFace;
+      color: ButtonText;
+  
+      font-family: Arial, sans-serif;
+      font-size: 13.3333px;
+      font-weight: 400;
+    }
+
     /*  mobile view styles */
     @media only screen and (max-width: 767px) {
       .row {
@@ -563,7 +585,7 @@
     </section>
 
     <!--<button id="downloadBtn">Print</button>-->
-    <button id="downloadBtn"><a href="./resume.html" target="_blank">Resume</a></button>
+    <a class="downloadBtn" id="downloadBtn" href="./resume.html" target="_blank">Resume</a>
   </main>
 
   <script src="https://cdn.jsdelivr.net/npm/moment@2.25.3/moment.min.js"></script>
