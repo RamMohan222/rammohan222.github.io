@@ -4,8 +4,6 @@
 <head>
   <!-- Required meta tags -->
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
   <meta name="description" content="RamaMohanaRao.M | Fullstack Dev Java, NodeJs, ReactJs, NextJs, AWS">
   <meta name="apple-mobile-web-app-title" content="RamaMohanaRao.M | Fullstack Dev">
@@ -16,27 +14,24 @@
 
   <meta property="og:site_name" content="RamaMohanaRao.M | Fullstack Dev">
   <meta property="og:title" content="RamaMohanaRao.M | FullStack Dev Java, NodeJs, ReactJs, NextJs, AWS" />
-  <meta property="og:url" content="https://www.ram222mohan.com" />
+  <meta property="og:url" content="https://www.ram222mohan.com/" />
   <meta property="og:description"
-    content="Fullstack developer with around 10+ years of exp with Java, SpringBoot, Spring Cloud, Microservice, NodeJs, ReactJs, NextJs and AWS" />
-  <meta property="og:image" content="https://ram222mohan.com/assets/profile.jpg" />
+    content="Fullstack developer with around 11+ years of exp with Java, SpringBoot, Spring Cloud, Microservice, NodeJs, ReactJs, NextJs and AWS" />
+  <meta property="og:image" content="https://www.ram222mohan.com/assets/profile.jpg" />
 
-  <link rel="canonical" href="https://www.ram222mohan.com" />
-  <link rel="alternate" hreflang="x-default" href="https://www.ram222mohan.com/index.html">
-  <link rel="alternate" hreflang="en" href="https://www.ram222mohan.com/index.html">
-  <link rel='shortcut icon' href='./assets/profile.jpg' type='image/x-icon' />
+  <link rel="canonical" href="https://www.ram222mohan.com/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.ram222mohan.com/" />
+  <link rel="alternate" hreflang="en" href="https://www.ram222mohan.com/" />
+  <link rel="icon" href="./assets/profile.jpg" type="image/jpeg" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wdth,wght@87.5,500&display=swap" rel="stylesheet">
 
-  <link href="./fontawesome-free-5.10.2-web/css/all.css" rel="stylesheet">
-  <script defer src="./fontawesome-free-5.10.2-web/js/all.js"></script>
-  <!-- Our project just needs Font Awesome Solid + Brands -->
-  <link href="./fontawesome-free-5.10.2-web/css/fontawesome.css" rel="stylesheet">
-  <link href="./fontawesome-free-5.10.2-web/css/brands.css" rel="stylesheet">
-  <link href="./fontawesome-free-5.10.2-web/css/solid.css" rel="stylesheet">
+  <link href="./fontawesome-free-5.10.2-web/css/all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/gh/RamMohan222/web-widget-metrics-info@v1.0.8/output/index.css"
+    rel="stylesheet" />
   <title>RamaMohanaRao.M | Fullstack Dev</title>
   <!-- Google Tag Manager -->
   <script>
@@ -72,24 +67,12 @@
       --body--background: #00000075;
       --paper-background: #eee;
       --title-color: #2c2a2a;
-      --work-exp-background: #06ad06;
-    }
-
-    .kalam-light {
-      font-family: "Kalam", cursive;
-      font-weight: 300;
-      font-style: normal;
+      --work-exp-background: #058205;
     }
 
     .kalam-regular {
       font-family: "Kalam", cursive;
       font-weight: 400;
-      font-style: normal;
-    }
-
-    .kalam-bold {
-      font-family: "Kalam", cursive;
-      font-weight: 700;
       font-style: normal;
     }
 
@@ -123,12 +106,20 @@
       background-color: var(--body--background);
     }
 
-    cite a {
+    .social_links a {
       text-decoration: none;
     }
 
+    .contact_info a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .contact_info a:hover {
+      text-decoration: underline;
+    }
+
     .container {
-      margin-top: 10px;
       display: grid;
       justify-content: center;
       place-items: center;
@@ -142,13 +133,6 @@
       box-sizing: content-box;
       margin: 10px auto;
       background-color: var(--paper-background);
-    }
-
-    .image_wrapper img {
-      height: auto;
-      width: 100px;
-      mix-blend-mode: darken;
-      overflow: hidden;
     }
 
     .border_bottom {
@@ -169,16 +153,19 @@
     .contact_info div {
       display: flex;
       justify-content: center;
+      align-items: center;
+      column-gap: 4px;
     }
 
     .title {
       font-size: x-large;
+      font-weight: normal;
       color: var(--title-color);
+      transition: text-shadow 150ms ease;
     }
 
     .title:hover {
       text-shadow: 0px 1px 2px #aaa;
-      transition: all 1.5ms;
     }
 
     .social_links {
@@ -194,7 +181,7 @@
       width: fit-content;
       margin: auto;
       margin-top: 5px;
-      padding: 1px 5px 1px 5px;
+      padding: 1px 8px;
       border-radius: 30px;
       color: white;
     }
@@ -220,58 +207,40 @@
       text-align: center;
     }
 
-    .nav_menu {
-      position: inherit;
+    .about_text {
+      font-size: small;
     }
 
-    #downloadBtn {
-      margin-top: 20px;
-      padding: 5px 10px 5px 10px;
-      border-radius: 5px;
-      border: 1px solid gray;
-
-      &:hover {
-        border: 1px solid #333;
-        background-color: #ccc;
-        color: #000;
-        box-shadow: 0px 0px 2px 2px #ddd;
-      }
-    }
-
-    .hide-in-pdf {
-      display: none !important;
-      /* Hide the element in PDF */
-    }
-
-    .pdf-view {
-      margin-top: 0 !important;
-      /* Reset top margin for PDF */
-    }
-
-    small > p::before {
+    .about_text > p::before {
       content: "- ";
     }
 
-    /* trying to inherit default html button style */
+    .role_title {
+      font-size: 0.83em;
+      font-weight: bold;
+    }
+
     .downloadBtn {
-      appearance: auto;
       display: inline-block;
-      text-align: center;
-      cursor: default;
-  
-      box-sizing: border-box;
-  
-      padding: 2px 6px;
-  
-      border: 2px outset ButtonBorder;
-      border-radius: 0;
-  
+      margin-top: 20px;
+      padding: 5px 10px;
+      border-radius: 5px;
+      border: 1px solid gray;
       background-color: ButtonFace;
       color: ButtonText;
-  
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
       font-family: Arial, sans-serif;
       font-size: 13.3333px;
       font-weight: 400;
+    }
+
+    .downloadBtn:hover {
+      border: 1px solid #333;
+      background-color: #ccc;
+      color: #000;
+      box-shadow: 0px 0px 2px 2px #ddd;
     }
 
     /*  mobile view styles */
@@ -322,11 +291,8 @@
       }
 
       .sticky_row {
-        position: sticky;
         position: -webkit-sticky;
-        position: -ms-sticky;
-        position: -o-sticky;
-        position: -moz-sticky;
+        position: sticky;
         top: 0;
       }
 
@@ -348,47 +314,45 @@
 </head>
 
 <body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5KGJZ4KK"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
   <main class="container">
-    <div class="image_wrapper">
-      <!-- <img src="https://ram222mohan.com/assets/profile.jpg" /> -->
-    </div>
     <section class="row border_bottom sticky_row">
-      <div class="title kalam-regular"><span id="console-text"></span><span class='console-underscore'
-          id='console'>&#95;</span></div>
+      <h1 class="title kalam-regular"><span id="console-text"></span><span class="console-underscore"
+          id="console">&#95;</span></h1>
       <div class="contact_info inconsolata-contact-info">
         <div>
-          <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="#5f6368">
+          <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="#5f6368">
             <path
               d="M763-145q-121-9-229.5-59.5T339-341q-86-86-135.5-194T144-764q-2-21 12.29-36.5Q170.57-816 192-816h136q17 0 29.5 10.5T374-779l24 106q2 13-1.5 25T385-628l-97 98q20 38 46 73t57.97 65.98Q422-361 456-335.5q34 25.5 72 45.5l99-96q8-8 20-11.5t25-1.5l107 23q17 5 27 17.5t10 29.5v136q0 21.43-16 35.71Q784-143 763-145ZM255-600l70-70-17.16-74H218q5 38 14 73.5t23 70.5Zm344 344q35.1 14.24 71.55 22.62Q707-225 744-220v-90l-75-16-70 70ZM255-600Zm344 344Z" />
           </svg>
-          <span>+91 99666 50524</span>
+          <a href="tel:+919966650524">+91 99666 50524</a>
         </div>
         <div>
-          <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="#5f6368">
+          <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="#5f6368">
             <path
               d="M168-192q-29.7 0-50.85-21.16Q96-234.32 96-264.04v-432.24Q96-726 117.15-747T168-768h624q29.7 0 50.85 21.16Q864-725.68 864-695.96v432.24Q864-234 842.85-213T792-192H168Zm312-240L168-611v347h624v-347L480-432Zm0-85 312-179H168l312 179Zm-312-94v-85 432-347Z" />
           </svg>
-          <span>ram222mohan@gmail.com</span>
+          <a href="mailto:ram222mohan@gmail.com">ram222mohan@gmail.com</a>
         </div>
       </div>
     </section>
     <section class="row border_bottom">
-      <span class="social_links">
-        <cite title="linkedin/RamMohan222">
-          <a href="https://www.linkedin.com/in/rammohan222" target="_blank">
-            <i class="fab fa-linkedin"></i>
-          </a>
-        </cite>
-        <cite title="github/RamMohan222">
-          <a href="https://github.com/RamMohan222" target="_blank">
-            <i class="fab fa-github"></i>
-          </a>
-        </cite>
-        <cite title="linktr.ee/RamMohan222">
-          <a href="https://linktr.ee/RamMohan222" target="_blank">
-            <i class="fas fa-link"></i>
-          </a>
-        </cite>
+      <div class="social_links">
+        <a href="https://www.linkedin.com/in/rammohan222" target="_blank" rel="noopener noreferrer"
+          title="linkedin/RamMohan222" aria-label="LinkedIn profile">
+          <i class="fab fa-linkedin" aria-hidden="true"></i>
+        </a>
+        <a href="https://github.com/RamMohan222" target="_blank" rel="noopener noreferrer"
+          title="github/RamMohan222" aria-label="GitHub profile">
+          <i class="fab fa-github" aria-hidden="true"></i>
+        </a>
+        <a href="https://linktr.ee/RamMohan222" target="_blank" rel="noopener noreferrer"
+          title="linktr.ee/RamMohan222" aria-label="Linktree profile">
+          <i class="fas fa-link" aria-hidden="true"></i>
+        </a>
         <!--
           <cite title="medium/rammohan222">
             <a href="https://rammohan222.medium.com/" target="_blank">
@@ -411,48 +375,46 @@
             </a>
           </cite>
           -->
-      </span>
-      <span class="working_info">
+      </div>
+      <div class="working_info">
         <strong class="inconsolata-contact-info">Working At: </strong>
-        <a class="inconsolata-contact-info" href="https://www.valuelabs.com/" target="_blank">ValueLabs</a>
+        <a class="inconsolata-contact-info" href="https://www.valuelabs.com/" target="_blank" rel="noopener noreferrer">ValueLabs</a>
         <div id="exp" class="inconsolata-contact-info"></div>
-      </span>
+      </div>
     </section>
     <!-- ABOUT -->
     <section class="row row_content kalam-regular">
-      <span>
-      <div class="sub_title">
-        ABOUT ME
+      <div>
+        <h2 class="sub_title">ABOUT ME</h2>
+        <div class="about_text">
+          <p>
+            I’m a passionate
+            <strong>Java Fullstack Developer</strong> with
+            <strong>11 years of experience</strong> building scalable enterprise
+            applications, cloud-native systems and modern web platforms.
+          </p>
+          <p>
+            I specialize in Java, Spring Boot, Spring Cloud, Microservices,
+            React.js, Next.js, Node.js, Kafka and AWS with strong expertise in
+            backend architecture, frontend engineering, distributed systems and
+            cloud-native development.
+          </p>
+          <p>
+            Currently working as a <strong>System Analyst at ValueLabs</strong>,
+            I focus on building maintainable enterprise systems using clean
+            code, architecture, scalable APIs and performance-driven engineering
+            practices.
+          </p>
+          <p>
+            I’m a continuous learner who believes in constantly evolving through
+            technology, problem solving and real-world engineering challenges.
+          </p>
+          <p style="margin-top: 10px;">
+            I Enjoy:
+            <strong>Learn, Build, Deliver — Repeat.</strong>
+          </p>
+        </div>
       </div>
-      <small>
-      <p>
-        I’m a passionate
-        <strong>Java Fullstack Developer</strong> with
-        <strong>11 years of experience</strong> building scalable enterprise
-        applications, cloud-native systems and modern web platforms.
-      </p>
-      <p>
-        I specialize in Java, Spring Boot, Spring Cloud, Microservices,
-        React Js, Next Js, Node Js, Kafka and AWS with strong expertise in
-        backend architecture, frontend engineering, distributed systems and
-        cloud-native development.
-      </p>
-      <p>
-        Currently working as a <strong>System Analyst at ValueLabs</strong>,
-        I focus on building maintainable enterprise systems using clean
-        code, architecture, scalable APIs and performance-driven engineering
-        practices.
-      </p>
-      <p>
-        I’m a continuous learner who believes in constantly evolving through
-        technology, problem solving and real-world engineering challenges.
-      </p>
-      <p style="margin-top: 10px;">
-        I Enjoy:
-        <strong>Learn, Build, Deliver — Repeat.</strong>
-      </p>
-      </small>
-      </span>
     </section>
 
     <!-- SKILLS -->
@@ -520,12 +482,12 @@
     </section>
     -->
     <section class="row row_content kalam-regular">
-      <span>
-        <div class="sub_title">EDUCATION</div>
+      <div>
+        <h2 class="sub_title">EDUCATION</h2>
         <ul class="list-style-none">
           <li><small>Master of Computer Applications (MCA), JKC College, Guntur – <strong>Acharya Nagarjuna University</strong>, 2014.</small></li>
         </ul>
-      </span>
+      </div>
     </section>
     <!-- <section class="row row_content kalam-regular">
       <span>
@@ -550,60 +512,55 @@
     </section> -->
     
     <section class="row row_content kalam-regular">
-      <span>
-        <div class="sub_title">EXPERIENCE</div>
+      <div>
+        <h2 class="sub_title">EXPERIENCE</h2>
         <ul class="list-style">
-          <li><small>ValueLabs, Hyderabad, from 3-May-2022 to till current date.</small></li>
-          <ul class="list-style-none">
-            <li>
-              <h5><i>- As a System Analyst</i></h5>
-            </li>
-          </ul>
+          <li>
+            <small>ValueLabs, Hyderabad, from 3-May-2022 to present.</small>
+            <ul class="list-style-none">
+              <li class="role_title"><i>- As a System Analyst</i></li>
+            </ul>
+          </li>
 
-          <li><small>Yash Technologies, Hyderabad, from 14-Aug-2020 to 3-May-2022.</small></li>
-          <ul class="list-style-none">
-            <li>
-              <h5><i>- As a Module Lead</i></h5>
-            </li>
-          </ul>
+          <li>
+            <small>Yash Technologies, Hyderabad, from 14-Aug-2020 to 3-May-2022.</small>
+            <ul class="list-style-none">
+              <li class="role_title"><i>- As a Module Lead</i></li>
+            </ul>
+          </li>
 
-          <li><small>Neviton Softech Pvt ltd, Bangalore, from 10-July-2017 to 6-Aug-2020.</small></li>
-          <ul class="list-style-none">
-            <li>
-              <h5><i>- As a Senior Software Engineer</i></h5>
-            </li>
-          </ul>
+          <li>
+            <small>Neviton Softech Pvt. Ltd., Bangalore, from 10-July-2017 to 6-Aug-2020.</small>
+            <ul class="list-style-none">
+              <li class="role_title"><i>- As a Senior Software Engineer</i></li>
+            </ul>
+          </li>
 
-          <li><small>Sun KPO IT & Engineering Services, Hyderabad, from 15-Oct-2015 to 10-July-2017.</small></li>
-          <ul class="list-style-none">
-            <li class="kalam-light">
-              <h5><i>- As a Software Engineer</i></h5>
-            </li>
-          </ul>
+          <li>
+            <small>Sun KPO IT &amp; Engineering Services, Hyderabad, from 15-Oct-2015 to 10-July-2017.</small>
+            <ul class="list-style-none">
+              <li class="role_title"><i>- As a Software Engineer</i></li>
+            </ul>
+          </li>
         </ul>
-      </span>
+      </div>
     </section>
 
     <!--<button id="downloadBtn">Print</button>-->
-    <a class="downloadBtn" id="downloadBtn" href="./resume.html" target="_blank">Resume</a>
+    <a class="downloadBtn" id="downloadBtn" href="./resume.html" target="_blank" rel="noopener noreferrer">Resume</a>
   </main>
 
-  <script src="https://cdn.jsdelivr.net/npm/moment@2.25.3/moment.min.js"></script>
-  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
-    integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
-    crossorigin="anonymous"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.2/html2pdf.bundle.min.js"></script>
   <script>
     document.addEventListener("click", function (event) {
       const link = event.target.closest("a");
       if (!link) return;
-  
+
       let eventName = link.dataset.track;
-  
+
       // Automatically identify common portfolio links.
       if (!eventName) {
         const href = (link.getAttribute("href") || "").toLowerCase();
-  
+
         if (href.includes("resume.html")) {
           eventName = "resume_click";
         } else if (href.includes("linkedin.com")) {
@@ -616,9 +573,9 @@
           eventName = "contact_click";
         }
       }
-  
+
       if (!eventName) return;
-  
+
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({
         event: eventName,
@@ -628,108 +585,113 @@
       });
     });
 
-    function getExp() {
-      var totalMonths = Math.round(moment().diff(moment('2015-10-15', 'YYYY-MM-DD'), 'months', true));
-      var years = Math.floor(totalMonths / 12);
-      var months = Math.round(totalMonths % 12);
-      return { years, months }
+    function getExp(startDateStr) {
+      const [startYear, startMonth, startDay] = startDateStr.split("-").map(Number);
+      const now = new Date();
+      let years = now.getFullYear() - startYear;
+      let months = (now.getMonth() + 1) - startMonth;
+
+      if (now.getDate() < startDay) {
+        months -= 1;
+      }
+      if (months < 0) {
+        years -= 1;
+        months += 12;
+      }
+
+      return { years, months };
     }
 
-    $(document).ready(function () {
-      var exp = getExp();
-      console.log(exp);
-      $('#exp').text("Total Exp: " + exp.years + "." + exp.months + " Years");
-      consoleText(['RamaMohanaRao. M', 'RamMohan. M', 'Ram. M'], 'console-text', ['#333']);
-    });
+    function formatExp(exp) {
+      const parts = [exp.years + (exp.years === 1 ? " yr" : " yrs")];
+      if (exp.months > 0) {
+        parts.push(exp.months + (exp.months === 1 ? " mo" : " mos"));
+      }
+      return "Total Exp: " + parts.join(" ");
+    }
 
     function consoleText(words, id, colors) {
-      if (colors === undefined) colors = ['#333'];
-      var visible = true;
-      var con = document.getElementById('console');
-      var letterCount = 1;
-      var x = 1;
-      var waiting = false;
-      var target = document.getElementById(id)
-      target.setAttribute('style', 'color:' + colors[0])
-      window.setInterval(function () {
+      const target = document.getElementById(id);
+      const con = document.getElementById("console");
+      if (!target || !words || words.length === 0) return null;
 
-        if (letterCount === 0 && waiting === false) {
-          waiting = true;
-          target.innerHTML = words[0].substring(0, letterCount)
-          window.setTimeout(function () {
-            var usedColor = colors.shift();
-            colors.push(usedColor);
-            var usedWord = words.shift();
-            words.push(usedWord);
-            x = 1;
-            target.setAttribute('style', 'color:' + colors[0])
-            letterCount += x;
-            waiting = false;
-          }, 1000)
-        } else if (letterCount === words[0].length + 1 && waiting === false) {
-          waiting = true;
-          window.setTimeout(function () {
-            x = -1;
-            letterCount += x;
-            waiting = false;
-          }, 1000)
-        } else if (waiting === false) {
-          target.innerHTML = words[0].substring(0, letterCount)
-          letterCount += x;
-        }
-      }, 120)
-      window.setInterval(function () {
-        if (visible === true) {
-          con.className = 'console-underscore hidden'
-          visible = false;
+      const palette = colors && colors.length > 0 ? colors : ["#333"];
+      let wordIndex = 0;
+      let colorIndex = 0;
+      let letterCount = 1;
+      let direction = 1;
+      let waiting = false;
+      let visible = true;
+      let pauseTimer = null;
 
-        } else {
-          con.className = 'console-underscore'
-          visible = true;
+      target.style.color = palette[colorIndex];
+
+      const typingTimer = window.setInterval(function () {
+        const currentWord = words[wordIndex];
+        if (letterCount === 0 && !waiting) {
+          waiting = true;
+          target.textContent = "";
+          pauseTimer = window.setTimeout(function () {
+            colorIndex = (colorIndex + 1) % palette.length;
+            wordIndex = (wordIndex + 1) % words.length;
+            direction = 1;
+            target.style.color = palette[colorIndex];
+            letterCount = 1;
+            waiting = false;
+          }, 1000);
+        } else if (letterCount === currentWord.length + 1 && !waiting) {
+          waiting = true;
+          pauseTimer = window.setTimeout(function () {
+            direction = -1;
+            letterCount += direction;
+            waiting = false;
+          }, 1000);
+        } else if (!waiting) {
+          target.textContent = currentWord.substring(0, letterCount);
+          letterCount += direction;
         }
-      }, 400)
+      }, 120);
+
+      const cursorTimer = con ? window.setInterval(function () {
+        visible = !visible;
+        con.className = visible ? "console-underscore" : "console-underscore hidden";
+      }, 400) : null;
+
+      return function cleanup() {
+        window.clearInterval(typingTimer);
+        if (cursorTimer !== null) window.clearInterval(cursorTimer);
+        if (pauseTimer !== null) window.clearTimeout(pauseTimer);
+      };
     }
 
     document.addEventListener("DOMContentLoaded", function () {
-      var stickyElement = document.querySelector('.sticky_row');
-      window.addEventListener('scroll', function () {
-        var rect = stickyElement.getBoundingClientRect();
-        if (rect.top <= 0) {
-          stickyElement.classList.add('bgcolor');
-        } else {
-          stickyElement.classList.remove('bgcolor');
+      const expEl = document.getElementById("exp");
+      if (expEl) {
+        expEl.textContent = formatExp(getExp("2015-10-15"));
+      }
+
+      consoleText(["RamaMohanaRao. M", "RamMohan. M", "Ram. M"], "console-text", ["#333"]);
+
+      const stickyElement = document.querySelector(".sticky_row");
+      if (!stickyElement) return;
+
+      const desktopQuery = window.matchMedia("(min-width: 768px)");
+      function updateStickyBg() {
+        if (!desktopQuery.matches) {
+          stickyElement.classList.remove("bgcolor");
+          return;
         }
-      });
-    });
+        const rect = stickyElement.getBoundingClientRect();
+        stickyElement.classList.toggle("bgcolor", rect.top <= 0);
+      }
 
-    $('#downloadBtn1').click(function () {
-      // Get the content to convert to PDF
-      var element = document.getElementsByClassName('container')[0];
-      var exp = getExp();
-      // Set the options for the PDF
-      var opt = {
-        margin: 0.5,
-        filename: 'RamaMohanaRao.M_Exp' + exp.years + '.' + exp.months + '_Fullstack_Java_React.pdf',
-        image: { type: 'jpeg', quality: 0.98 },
-        html2canvas: { scale: 2 },
-        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
-      };
-
-      $('.image_wrapper').addClass('hide-in-pdf').addClass('.pdf-view');
-      $('#downloadBtn').css({ 'display': 'none' });
-      $('.sticky_row').css({ 'background-color': 'transparent' });
-      $('#console-text').text('Rama Mohana Rao. Molabanti');
-
-      // Generate the PDF
-      html2pdf().from(element).set(opt).save().then(function () {
-        $('.image_wrapper').removeClass('hide-in-pdf').removeClass('.pdf-view');
-        $('#downloadBtn').css({ 'display': 'initial' });
-        $('.sticky_row').css({ 'background-color': 'var(--sticky-row-background)' });
-      });
+      window.addEventListener("scroll", updateStickyBg, { passive: true });
+      if (typeof desktopQuery.addEventListener === "function") {
+        desktopQuery.addEventListener("change", updateStickyBg);
+      }
+      updateStickyBg();
     });
   </script>
-  <link href="https://cdn.jsdelivr.net/gh/RamMohan222/web-widget-metrics-info@v1.0.8/output/index.css"
-    rel="stylesheet" />
   <script src="https://cdn.jsdelivr.net/gh/RamMohan222/web-widget-metrics-info@v1.0.8/output/index.js"></script>
 </body>
 
