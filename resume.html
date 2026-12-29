@@ -2,12 +2,9 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
   <!-- Required meta tags -->
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="RamaMohanaRao.M | Fullstack Dev Java, NodeJs, ReactJs, NextJs, AWS">
   <meta name="apple-mobile-web-app-title" content="RamaMohanaRao.M | Fullstack Dev">
   <meta name="application-name" content="RamaMohanaRao.M | Fullstack Dev">
@@ -17,16 +14,23 @@
 
   <meta property="og:site_name" content="RamaMohanaRao.M | Fullstack Dev">
   <meta property="og:title" content="RamaMohanaRao.M | FullStack Dev Java, NodeJs, ReactJs, NextJs, AWS" />
-  <meta property="og:url" content="https://www.ram222mohan.com" />
+  <meta property="og:url" content="https://www.ram222mohan.com/" />
   <meta property="og:description"
-    content="Fullstack developer with around 10+ years of exp with Java, SpringBoot, Spring Cloud, Microservice, NodeJs, ReactJs, NextJs and AWS" />
-  <meta property="og:image" content="https://ram222mohan.com/assets/profile.jpg" />
+    content="Fullstack developer with around 11+ years of exp with Java, SpringBoot, Spring Cloud, Microservice, NodeJs, ReactJs, NextJs and AWS" />
+  <meta property="og:image" content="https://www.ram222mohan.com/assets/profile.jpg" />
 
-  <link rel="canonical" href="https://www.ram222mohan.com" />
-  <link rel="alternate" hreflang="x-default" href="https://www.ram222mohan.com/index.html">
-  <link rel="alternate" hreflang="en" href="https://www.ram222mohan.com/index.html">
-  <link rel='shortcut icon' href='./assets/profile.jpg' type='image/x-icon' />
+  <link rel="canonical" href="https://www.ram222mohan.com/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.ram222mohan.com/" />
+  <link rel="alternate" hreflang="en" href="https://www.ram222mohan.com/" />
+  <link rel="icon" href="./assets/profile.jpg" type="image/jpeg" />
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wdth,wght@87.5,500&display=swap" rel="stylesheet">
+
+  <link href="./fontawesome-free-5.10.2-web/css/all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/gh/RamMohan222/web-widget-metrics-info@v1.0.8/output/index.css" rel="stylesheet" />
   <title>Rama Mohana Rao M – Resume</title>
   <script>(function (w, d, s, l, i) {
       w[l] = w[l] || []; w[l].push({
@@ -235,7 +239,7 @@
   <!-- ════════════════════════════════ PROFESSIONAL SUMMARY ══ -->
   <div class="section-title">Professional Summary</div>
   <ul>
-    <li>10+ years of experience in enterprise application development using Java / Java EE and Node.js.</li>
+    <li><span id="exp">11</span> years of experience in enterprise application development using Java / Java EE and Node.js.</li>
     <li>Experience in developing monolithic and microservices architectures and in smooth migration between the two
       models.</li>
     <li>Strong experience with the Spring ecosystem – Spring, Spring Boot, and Spring Cloud – for building scalable
@@ -392,7 +396,29 @@
   </a>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.2/html2pdf.bundle.min.js"></script>
   <script>
+    function getExp(startDateStr) {
+      const [startYear, startMonth, startDay] = startDateStr.split("-").map(Number);
+      const now = new Date();
+      let years = now.getFullYear() - startYear;
+      let months = (now.getMonth() + 1) - startMonth;
+
+      if (now.getDate() < startDay) {
+        months -= 1;
+      }
+      if (months < 0) {
+        years -= 1;
+        months += 12;
+      }
+
+      return { years, months };
+    }
     document.addEventListener("DOMContentLoaded", function () {
+        const expEl = document.getElementById("exp");
+        if (expEl) {
+          const { years } = getExp("2015-10-15");
+          expEl.textContent = `${years}`;
+        }
+
         const resumeLink = document.getElementById("downloadBtn");
         if (resumeLink) {
             resumeLink.addEventListener("click", function () {
